@@ -1,0 +1,1 @@
+Mods are created in Visual Studio Commuity as C# Class Libraries with references to the assemblies: Assembly-CSharp.dll (Nimbatus-Data) and OmegaMod.dll
