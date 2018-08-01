@@ -1,0 +1,1 @@
+to install, make sure you are in alpha, download the latest Release, and unzip the file in Nimbatus\Windows64\Nimbatus_Data\Managed and overwrite existing files
