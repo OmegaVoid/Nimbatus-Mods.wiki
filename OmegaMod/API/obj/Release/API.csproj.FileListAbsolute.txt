@@ -1,0 +1,11 @@
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\API\bin\Release\API.dll
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\API\bin\Release\API.pdb
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\API\bin\Release\Newtonsoft.Json.dll
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\API\bin\Release\Newtonsoft.Json.xml
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\API\obj\Release\API.csprojAssemblyReference.cache
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\API\obj\Release\API.csproj.CoreCompileInputs.cache
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\API\obj\Release\API.csproj.CopyComplete
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\API\obj\Release\API.dll
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\API\obj\Release\API.pdb
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\bin\Release\API.dll
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\bin\Release\API.pdb

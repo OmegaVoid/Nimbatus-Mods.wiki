@@ -1,0 +1,8 @@
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\CheatMod\bin\Release\CheatMod.dll
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\CheatMod\bin\Release\CheatMod.pdb
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\CheatMod\obj\Release\CheatMod.csprojAssemblyReference.cache
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\CheatMod\obj\Release\CheatMod.csproj.CoreCompileInputs.cache
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\CheatMod\obj\Release\CheatMod.dll
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\CheatMod\obj\Release\CheatMod.pdb
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\bin\Release\CheatMod.dll
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\bin\Release\CheatMod.pdb

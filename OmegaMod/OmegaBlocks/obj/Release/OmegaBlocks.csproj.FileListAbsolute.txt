@@ -1,0 +1,9 @@
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaBlocks\bin\Release\OmegaBlocks.dll
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaBlocks\bin\Release\OmegaBlocks.pdb
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaBlocks\bin\Release\MonoMod.exe
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaBlocks\obj\Release\OmegaBlocks.csprojAssemblyReference.cache
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaBlocks\obj\Release\OmegaBlocks.csproj.CoreCompileInputs.cache
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaBlocks\obj\Release\OmegaBlocks.dll
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaBlocks\obj\Release\OmegaBlocks.pdb
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\bin\Release\OmegaBlocks.dll
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\bin\Release\OmegaBlocks.pdb

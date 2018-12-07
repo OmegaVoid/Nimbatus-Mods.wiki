@@ -1,0 +1,58 @@
+{
+  "version": 3,
+  "targets": {
+    ".NETFramework,Version=v4.7.1": {},
+    ".NETFramework,Version=v4.7.1/win": {},
+    ".NETFramework,Version=v4.7.1/win-x64": {},
+    ".NETFramework,Version=v4.7.1/win-x86": {}
+  },
+  "libraries": {},
+  "projectFileDependencyGroups": {
+    ".NETFramework,Version=v4.7.1": []
+  },
+  "packageFolders": {
+    "C:\\Users\\OmegaRogue\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "D:\\Projects\\Nimbatus\\Nimbatus-Mods\\OmegaMod\\ExampleMod\\ExampleMod.csproj",
+      "projectName": "ExampleMod",
+      "projectPath": "D:\\Projects\\Nimbatus\\Nimbatus-Mods\\OmegaMod\\ExampleMod\\ExampleMod.csproj",
+      "packagesPath": "C:\\Users\\OmegaRogue\\.nuget\\packages\\",
+      "outputPath": "D:\\Projects\\Nimbatus\\Nimbatus-Mods\\OmegaMod\\ExampleMod\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\OmegaRogue\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net471"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {},
+        "https://www.myget.org/F/dsharpplus-nightly/api/v3/index.json": {}
+      },
+      "frameworks": {
+        "net471": {
+          "projectReferences": {}
+        }
+      }
+    },
+    "frameworks": {
+      "net471": {}
+    },
+    "runtimes": {
+      "win": {
+        "#import": []
+      },
+      "win-x64": {
+        "#import": []
+      },
+      "win-x86": {
+        "#import": []
+      }
+    }
+  }
+}

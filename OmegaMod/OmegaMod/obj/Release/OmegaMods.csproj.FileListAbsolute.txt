@@ -1,0 +1,11 @@
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaMod\bin\Release\OmegaMod.dll.config
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaMod\bin\Release\OmegaMod.dll
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaMod\bin\Release\OmegaMod.pdb
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaMod\bin\Release\Assembly-CSharp.dll
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaMod\obj\Release\OmegaMods.csprojAssemblyReference.cache
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaMod\obj\Release\OmegaMods.csproj.CoreCompileInputs.cache
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaMod\obj\Release\OmegaMod.dll
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\OmegaMod\obj\Release\OmegaMod.pdb
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\bin\Release\OmegaMod.dll.config
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\bin\Release\OmegaMod.dll
+C:\Users\OmegaRogue\RiderProjects\Nimbatus-Mods\OmegaMod\bin\Release\OmegaMod.pdb
