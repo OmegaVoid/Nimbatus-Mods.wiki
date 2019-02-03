@@ -2,6 +2,18 @@
 
 ## Functions
 
+### BindableDronePart
+
+```
+void AddKeyBindings(params KeyBinding[] keys)
+```
+Adds the given Input Keybindings to a BindableDronePart
+
+```
+void RemoveKeyBindings(params KeyBinding[] keys)
+```
+Removes the given Input Keybindings to a BindableDronePart
+
 ### SensorParts
 
 ```
@@ -14,17 +26,6 @@ void RemoveEventBindings(params KeyBinding[] keys)
 ```
 Removes the given Output Keybindings from a SensorPart
 
-### BindableDronePart
-
-```
-void AddKeyBindings(params KeyBinding[] keys)
-```
-Adds the given Input Keybindings to a BindableDronePart
-
-```
-void RemoveKeyBindings(params KeyBinding[] keys)
-```
-Removes the given Input Keybindings to a BindableDronePart
 
 ### AssetBundleModule
 
