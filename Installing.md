@@ -1,1 +1,0 @@
-To Install, Use [Partiality](https://github.com/PartialityModding/PartialityLauncher) and Copy the Mods Files to Nimbatus\Windows64
